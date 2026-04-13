@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STYZEN Inventory - Cadastro</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo-styzen.jpg" alt="Logo da Styzen" width="64" height="64">
+      <div>
+        <h1>Styzen Inventory</h1>
+        <p>Gestão de inventário corporativo de notebooks, computadores e periféricos</p>
+      </div>
+    </a>
+    <nav class="menu">
+      <a href="index.html">Dashboard</a>
+      <a href="ativos.html">Ativos</a>
+      <a href="cadastro.html" class="active">Cadastro</a>
+    </nav>
+  </div>
+</header>
+  <main class="container page-space grid-form">
+    <section class="panel">
+      <div class="section-head">
+        <div>
+          <span class="tag">Novo ativo</span>
+          <h2>Cadastro de equipamento</h2>
+          <p>Simulação de formulário para registrar notebooks, computadores e itens de TI.</p>
+        </div>
+      </div>
+      <form id="formAtivo" novalidate>
+        <label>Nome do equipamento
+          <input type="text" id="nomeAtivo" placeholder="Ex.: Notebook Dell Latitude 5420">
+        </label>
+        <label>Patrimônio
+          <input type="text" id="patrimonioAtivo" placeholder="Ex.: STY-010">
+        </label>
+        <label>Categoria
+          <select id="categoriaAtivo">
+            <option value="">Selecione</option>
+            <option>Notebook</option>
+            <option>Computador</option>
+            <option>Periférico</option>
+          </select>
+        </label>
+        <label>Setor
+          <input type="text" id="setorAtivo" placeholder="Ex.: Financeiro">
+        </label>
+        <label>Status
+          <select id="statusAtivo">
+            <option value="">Selecione</option>
+            <option>Em uso</option>
+            <option>Estoque</option>
+            <option>Manutenção</option>
+          </select>
+        </label>
+        <button class="btn primary full" type="submit">Salvar ativo</button>
+        <p id="mensagemAtivo" class="feedback"></p>
+      </form>
+    </section>
+
+    <section class="panel side-info">
+      <h3>Padrão do sistema</h3>
+      <ul>
+        <li>Interface com identidade visual da Styzen.</li>
+        <li>Separação de HTML, CSS e JavaScript.</li>
+        <li>Validação de campos obrigatórios no front-end.</li>
+        <li>Layout pronto para futura integração com back-end.</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="footer"><div class="container">Styzen Inventory • Sistema de inventário corporativo</div></footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
